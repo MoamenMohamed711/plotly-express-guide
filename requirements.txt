@@ -1,0 +1,10 @@
+plotly>=6.0
+pandas>=2.0
+numpy
+kaleido>=1.0
+statsmodels
+dash>=2.14
+jupyterlab
+ipykernel
+nbformat
+tabulate
