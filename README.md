@@ -3,10 +3,6 @@
 > A single, ordered reference for **Plotly Express** (`plotly.express`, usually imported as `px`), built on the **London Houses** dataset.
 > Every code cell in this notebook has been executed and every chart is rendered.
 
-**Sources merged into this guide**
-- GeeksforGeeks — [Using Plotly for Interactive Data Visualization in Python](https://www.geeksforgeeks.org/data-visualization/using-plotly-for-interactive-data-visualization-in-python/) (installation, `express` vs `graph_objects`, basic charts, range sliders, dropdowns/buttons, Dash)
-- The *Plotly for Data Analysis* course notebook (dataset exploration, `pd.cut`, encoding, practices and the London property project)
-
 ## Repository Contents & Quick Start
 
 | Path | Description |
