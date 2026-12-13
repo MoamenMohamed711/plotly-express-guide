@@ -112,39 +112,6 @@ print("Pandas version :", pd.__version__)
     Pandas version : 3.0.5
 
 
-### Renderer and global settings
-
-A **renderer** decides *how* `fig.show()` displays a figure. The cell below picks `plotly_mimetype+png`:
-
-- `plotly_mimetype` → the fully **interactive** chart (JupyterLab, VS Code, nteract)
-- `+png` → also stores a **static PNG snapshot** inside the notebook so charts are visible everywhere (GitHub, nbviewer, PDF export)
-
-If your environment cannot create PNGs (no `kaleido` / Chrome) the cell falls back to the interactive renderer only. Other renderers you may meet: `"browser"` (opens a browser tab), `"notebook"`, `"colab"`, `"vscode"`, `"png"`, `"svg"`.
-
-
-```python
-# =====================================
-# Renderer + global defaults
-# =====================================
-try:
-    pio.renderers.default = "plotly_mimetype+png"
-    pio.defaults.default_width = 900      # size of the static PNG snapshots
-    pio.defaults.default_height = 520
-    pio.defaults.default_scale = 1.5
-    pio.to_image(go.Figure(), format="png")          # test that static export works
-except Exception as e:                                # kaleido / Chrome not available
-    pio.renderers.default = "plotly_mimetype"
-    print("Static export unavailable -> interactive only:", type(e).__name__)
-
-pio.templates.default = "plotly_white"                # clean global look (see 6.4)
-print("Renderer :", pio.renderers.default)
-print("Template :", pio.templates.default)
-```
-
-    Renderer : plotly_mimetype+png
-    Template : plotly_white
-
-
 <a id="part2"></a>
 # Part 2: Plotly Express Fundamentals
 
